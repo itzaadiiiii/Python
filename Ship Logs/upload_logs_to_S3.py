@@ -1,4 +1,4 @@
-
+# This script zips the logs and upload it to S3 bucket.
 import os
 import sys
 import zipfile
